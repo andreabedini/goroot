@@ -39,6 +39,7 @@ const (
 	Hunknown HeadType = iota
 	Hdarwin
 	Hdragonfly
+	Hesx
 	Hfreebsd
 	Hjs
 	Hlinux
@@ -59,6 +60,8 @@ func (h *HeadType) Set(s string) error {
 		*h = Hdarwin
 	case "dragonfly":
 		*h = Hdragonfly
+	case "esx":
+		*h = Hesx
 	case "freebsd":
 		*h = Hfreebsd
 	case "js":
@@ -91,6 +94,8 @@ func (h HeadType) String() string {
 		return "darwin"
 	case Hdragonfly:
 		return "dragonfly"
+	case Hesx:
+		return "esx"
 	case Hfreebsd:
 		return "freebsd"
 	case Hjs:

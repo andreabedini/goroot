@@ -10,6 +10,7 @@ const IsAix = 0
 const IsAndroid = 0
 const IsDarwin = 1
 const IsDragonfly = 0
+const IsEsx = 0
 const IsFreebsd = 0
 const IsHurd = 0
 const IsIllumos = 0

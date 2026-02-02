@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-//go:build (mips || mipsle) && linux
+//go:build (mips || mipsle) && (linux || esx)
 
 package runtime
 
@@ -117,7 +117,7 @@ type sigactiont struct {
 	sa_flags   uint32
 	sa_handler uintptr
 	sa_mask    [4]uint32
-	// linux header does not have sa_restorer field,
+	// linux || esx header does not have sa_restorer field,
 	// but it is used in setsig(). it is no harm to put it here
 	sa_restorer uintptr
 }

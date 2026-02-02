@@ -107,6 +107,7 @@ func asmb2(ctxt *Link) {
 
 	// Elf
 	case objabi.Hdragonfly,
+		objabi.Hesx,
 		objabi.Hfreebsd,
 		objabi.Hlinux,
 		objabi.Hnetbsd,

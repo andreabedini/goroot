@@ -2571,6 +2571,7 @@ func prefixof(ctxt *obj.Link, a *obj.Addr) int {
 				}
 
 			case objabi.Hdragonfly,
+				objabi.Hesx,
 				objabi.Hfreebsd,
 				objabi.Hnetbsd,
 				objabi.Hopenbsd,

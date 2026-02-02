@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-//go:build arm64 && linux
+//go:build arm64 && (linux || esx)
 
 package cpu
 
@@ -40,7 +40,7 @@ func hwcapInit(os string) {
 	// HWCap was populated by the runtime from the auxiliary vector.
 	// See https://docs.kernel.org/arch/arm64/elf_hwcaps.html.
 	// Use HWCap information since reading aarch64 system registers
-	// is not supported in user space on older linux kernels.
+	// is not supported in user space on older linux || esx kernels.
 	ARM64.HasAES = isSet(HWCap, hwcap_AES)
 	ARM64.HasPMULL = isSet(HWCap, hwcap_PMULL)
 	ARM64.HasSHA1 = isSet(HWCap, hwcap_SHA1)

@@ -89,6 +89,7 @@ var okgoarch = []string{
 var okgoos = []string{
 	"darwin",
 	"dragonfly",
+	"esx",
 	"illumos",
 	"ios",
 	"js",
@@ -1072,6 +1073,7 @@ var unixOS = map[string]bool{
 	"android":   true,
 	"darwin":    true,
 	"dragonfly": true,
+	"esx":       true,
 	"freebsd":   true,
 	"hurd":      true,
 	"illumos":   true,
@@ -1774,6 +1776,7 @@ var cgoEnabled = map[string]bool{
 	"darwin/amd64":    true,
 	"darwin/arm64":    true,
 	"dragonfly/amd64": true,
+	"esx/amd64":       false,
 	"freebsd/386":     true,
 	"freebsd/amd64":   true,
 	"freebsd/arm":     true,

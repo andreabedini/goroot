@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-//go:build linux && s390x
+//go:build (linux || esx) && s390x
 
 package runtime
 

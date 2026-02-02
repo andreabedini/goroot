@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-//go:build linux && (386 || amd64 || arm || arm64 || loong64 || mips64 || mips64le || ppc64 || ppc64le || riscv64 || s390x)
+//go:build (linux || esx) && (386 || amd64 || arm || arm64 || loong64 || mips64 || mips64le || ppc64 || ppc64le || riscv64 || s390x)
 
 package runtime
 
@@ -11,7 +11,7 @@ import "unsafe"
 // Look up symbols in the Linux vDSO.
 
 // This code was originally based on the sample Linux vDSO parser at
-// https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/tools/testing/selftests/vDSO/parse_vdso.c
+// https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux || esx.git/tree/tools/testing/selftests/vDSO/parse_vdso.c
 
 // This implements the ELF dynamic linking spec at
 // http://sco.com/developers/gabi/latest/ch5.dynamic.html
