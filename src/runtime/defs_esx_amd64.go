@@ -90,6 +90,18 @@ const (
 
 	_AF_UNIX    = 0x1
 	_SOCK_DGRAM = 0x2
+
+	// Epoll constants
+	_EPOLL_CLOEXEC = 0x80000
+	_EPOLL_CTL_ADD = 0x1
+	_EPOLL_CTL_DEL = 0x2
+	_EPOLL_CTL_MOD = 0x3
+
+	_EPOLLIN    = 0x1
+	_EPOLLOUT   = 0x4
+	_EPOLLERR   = 0x8
+	_EPOLLHUP   = 0x10
+	_EPOLLRDHUP = 0x2000
 )
 
 type timespec struct {
